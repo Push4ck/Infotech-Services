@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infotech Services - Resume Services</title>
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- ========== NAVIGATION BAR ========== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo -->
+            <div class="logo">
+                <img src="assets/logo/logo.svg" alt="Company Logo" class="logo-image">
+            </div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <!-- Desktop Navigation Links -->
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About Us</a></li>
+                <li><a href="#services" class="nav-link">Our Services</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#faq" class="nav-link">FAQ</a></li>
+            </ul>
+
+            <!-- CTA Button (Desktop) -->
+            <a href="#quote" class="cta-button">Get A Quote</a>
+        </div>
+
+        <!-- Mobile Menu Sidebar -->
+        <div class="mobile-menu" id="mobileMenu">
+            <!-- Mobile Menu Header -->
+            <div class="mobile-menu-header">
+                <img src="assets/logo/logo.svg" alt="Company Logo" class="mobile-logo">
+                <button class="close-menu" id="closeMenu" aria-label="Close menu">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M18 6L6 18M6 6L18 18" stroke="#E31E2D" stroke-width="2" stroke-linecap="round" />
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation Links with Icons -->
+            <ul class="mobile-nav-links">
+                <!-- Home -->
+                <li>
+                    <a href="#home" class="mobile-nav-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" stroke="currentColor"
+                                stroke-width="2" />
+                        </svg>
+                        Home
+                    </a>
+                </li>
+
+                <!-- About Us -->
+                <li>
+                    <a href="#about" class="mobile-nav-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
+                            <path d="M12 16v-4M12 8h.01" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                        About Us
+                    </a>
+                </li>
+
+                <!-- Our Services -->
+                <li>
+                    <a href="#services" class="mobile-nav-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"
+                                stroke="currentColor" stroke-width="2" />
+                        </svg>
+                        Our Services
+                    </a>
+                </li>
+
+                <!-- Pricing -->
+                <li>
+                    <a href="#pricing" class="mobile-nav-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"
+                                stroke="currentColor" stroke-width="2" />
+                            <line x1="7" y1="7" x2="7.01" y2="7" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                        Pricing
+                    </a>
+                </li>
+
+                <!-- FAQ -->
+                <li>
+                    <a href="#faq" class="mobile-nav-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"
+                                stroke="currentColor" stroke-width="2" />
+                        </svg>
+                        FAQ
+                    </a>
+                </li>
+            </ul>
+
+            <!-- CTA Button (Mobile) -->
+            <a href="#quote" class="mobile-cta-button">CONTACT US</a>
+        </div>
+
+        <!-- Overlay Background (Mobile) -->
+        <div class="mobile-overlay" id="mobileOverlay"></div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero-section" id="home">
+        <div class="hero-container">
+            <!-- Hero Content (Left Side) -->
+            <div class="hero-content">
+                <!-- Main Heading -->
+                <h1 class="hero-title">
+                    Your Resume<br>
+                    <span class="highlight">Deserves A Yes</span> Let's<br>
+                    Make It Happen
+                </h1>
+
+                <!-- Description -->
+                <div class="hero-description">
+                    <p>If Your Resume Isn't Getting Responses, It's Time For An Upgrade.</p>
+                    <p>Get An ATS-Optimized Resume Crafted By HR Experts To Help You Land More Interviews. Our Resumes
+                        Are Designed To Get Your Foot In The Door And Place Your Name At The Top Of The Shortlist.</p>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="hero-buttons">
+                    <a href="#packages" class="btn-primary">RESUME PAKAGES</a>
+                    <a href="#contact" class="btn-secondary">CONTACT US</a>
+                </div>
+            </div>
+
+            <!-- Hero Image (Right Side) -->
+            <div class="hero-image">
+                <div class="hero-visual">
+                    <!-- Main Student Image -->
+                    <div class="student-image">
+                        <img src="assets/main.svg" alt="Student with resume" class="main-hero-img">
+                    </div>
+
+                    <!-- Floating Rating Card -->
+                    <div class="rating-card">
+                        <div class="rating-number">4.9</div>
+                        <div class="rating-stars-text">
+                            <div class="rating-stars">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                            <div class="rating-text">Instructor Rating</div>
+                        </div>
+                    </div>
+
+                    <!-- Floating Counter Card -->
+                    <div class="counter-card">
+                        <div class="counter-icon">🎓</div>
+                        <div class="counter-content">
+                            <div class="counter-number">260+</div>
+                            <div class="counter-text">Online Resume<br>Created</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== WHAT YOU GET SECTION ========== -->
+    <section class="what-you-get-section" id="services">
+        <div class="what-you-get-container">
+            <!-- Section Header -->
+            <div class="section-header">
+                <span class="section-tag">What You Get</span>
+                <h2 class="section-title">
+                    You're Not Just <span class="highlight-text">Another Applicant</span> And Your Resume Shouldn't Look
+                    Like One
+                </h2>
+            </div>
+
+            <!-- Service Cards Grid -->
+            <div class="cards-grid">
+                <!-- Card 1: Resume Format -->
+                <div class="service-card">
+                    <div class="card-image">
+                        <img src="assets/cards/1.svg" alt="Resume Format">
+                    </div>
+                    <h3 class="card-title">A Resume Format That Gets You Interviews</h3>
+                    <p class="card-description">Get a professionally written, keyword-optimized resume that lands in
+                        recruiter inboxes.</p>
+                </div>
+
+                <!-- Card 2: Cover Letter -->
+                <div class="service-card">
+                    <div class="card-image">
+                        <img src="assets/cards/2.svg" alt="Cover Letter">
+                    </div>
+                    <h3 class="card-title">A Cover Letter Style That Stands Out Strong</h3>
+                    <p class="card-description">Stand out with a cover letter that speaks directly to the role and
+                        reflects your strengths.</p>
+                </div>
+
+                <!-- Card 3: LinkedIn Profile -->
+                <div class="service-card">
+                    <div class="card-image">
+                        <img src="assets/cards/3.svg" alt="LinkedIn Profile">
+                    </div>
+                    <h3 class="card-title">A LinkedIn Profile That Works For You</h3>
+                    <p class="card-description">Attract the right eyes, start conversations, and show up in recruiter
+                        searches.</p>
+                </div>
+
+                <!-- Card 4: Interview Strategy -->
+                <div class="service-card">
+                    <div class="card-image">
+                        <img src="assets/cards/4.svg" alt="Interview Strategy">
+                    </div>
+                    <h3 class="card-title">An Interview Strategy That Builds Confidence</h3>
+                    <p class="card-description">Interview preperation with real HR professionals so you speak clearly
+                        confidently.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== MOBILE MENU SCRIPT ========== -->
+    <script>
+        // Get DOM elements
+        const hamburger = document.getElementById('hamburger');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileOverlay = document.getElementById('mobileOverlay');
+        const closeMenu = document.getElementById('closeMenu');
+
+        /**
+         * Opens the mobile menu
+         */
+        function openMobileMenu() {
+            mobileMenu.classList.add('active');
+            mobileOverlay.classList.add('active');
+            hamburger.style.display = 'none';
+            document.body.style.overflow = 'hidden'; // Prevent scrolling
+        }
+
+        /**
+         * Closes the mobile menu
+         */
+        function closeMobileMenu() {
+            mobileMenu.classList.remove('active');
+            mobileOverlay.classList.remove('active');
+            hamburger.style.display = 'flex';
+            document.body.style.overflow = ''; // Re-enable scrolling
+        }
+
+        // Event Listeners
+        hamburger.addEventListener('click', openMobileMenu);
+        closeMenu.addEventListener('click', closeMobileMenu);
+        mobileOverlay.addEventListener('click', closeMobileMenu);
+
+        // Close menu when clicking on any navigation link
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', closeMobileMenu);
+        });
+    </script>
+</body>
+
+</html>
